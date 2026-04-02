@@ -1,0 +1,33 @@
+# Environment
+.env
+
+# Video files
+*.mp4
+*.mkv
+*.wav
+*.mp3
+
+# Subtitle temp files
+*.srt
+*.ass
+
+# PDF assets
+assets/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Temp and output
+temp/
+output/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
